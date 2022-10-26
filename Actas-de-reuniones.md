@@ -1,3 +1,5 @@
+# REUNIÓN 1ª (16 10 2022)
+
 Reunión organizativa de 30 min para empezar a establecer la estructura del proyecto
 
 **PUNTOS DEL DÍA**
