@@ -57,7 +57,7 @@ Guillermo Santos Molero preguntó al grupo sobre qué puntos son los supuestos.
 
 ***
 
-# REUNIÓN 2 (18-10-2022)
+# REUNIÓN 2ª (18-10-2022)
 Reunión de 60min donde se comentan varios temas para la base del proyecto
 
 **PUNTOS DEL DÍA** 
