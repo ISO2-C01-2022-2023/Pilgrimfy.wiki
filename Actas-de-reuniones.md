@@ -250,7 +250,7 @@ No ha habido ningún ruego o pregunta que tratar.
 
 ***
 
-# REUNIÓN 5ª (03/11/2022)
+# REUNIÓN 5ª (03-11-2022)
 
 **PUNTOS DEL DÍA**
 
