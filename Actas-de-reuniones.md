@@ -192,7 +192,7 @@ No ha habido ningún ruego o pregunta que tratar.
 
 ***
 
-# REUNIÓN 4ª (27/10/22)
+# REUNIÓN 4ª (27-10-22)
 Reunión de 90min para la creación de la planificación del proyecto
 
 **PUNTOS DEL DÍA**
