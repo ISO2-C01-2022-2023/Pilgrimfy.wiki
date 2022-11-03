@@ -227,6 +227,7 @@ Las tareas de esta semana, por parejas, serán:
 - Víctor y Carlos enseñarán a usar los Issues al resto de miembros del equipo.
 
 **5. Próxima reunión**
+
 - Jueves 03/11/2022 - 19:00h
 
 **6. Ruegos y preguntas**
@@ -249,4 +250,62 @@ No ha habido ningún ruego o pregunta que tratar.
 
 ***
 
+# REUNIÓN 5ª (03/11/2022)
 
+**PUNTOS DEL DÍA**
+
+	1. Revisión del calendario
+	2. Revisión del diagrama de casos de uso
+	3. Uso de los issues
+	4. Tareas 
+	5. Puntos para la próxima reunión
+	6. Próxima reunión
+	7. Ruegos y preguntas
+
+**1. Revisión del calendario**
+
+En este punto revisamos en asamblea el calendario propuesto por Alonso y Jorge. Nos comentan que lo han realizado con Microsoft Projects, una herramienta que conocían previamente. Tras explicarnos brevemente cómo funciona, decidimos exportar el archivo a un formato de imagen general, como .png, ya que es más sencillo y visual.
+La fecha de comienzo cambia al día 04/11/2022, ya que tras una sesión con el cliente, hemos tenido que alargar la Iteración 1 unos días.
+El calendario se subirá a la sección Iteración 0 #Plan PDU
+
+**2. Revisión del diagrama de casos de uso**
+
+En esta revisión, analizamos el resultado del trabajo propuesto por Guillermo y Benedicto. Tras revisarlo, llegamos a un acuerdo de que está correcto y cumple con lo acordado. 
+Ocurre un problema, ya que no se dieron cuenta y lo hicieron en una versión anterior, por lo que durante la reunión actualizan Visual Paradigm a la versión acordada en reuniones anteriores, la 17.0. Tras solucionar este conflicto, se procede a subir el archivo a GitHub y cerrar el Issue correspondiente.
+
+**3. Uso de los issues**
+Tras una breve explicación del uso de los Issues, establecemos que:
+Cada fase de cada iteración tendrá un issue correspondiente, con quiénes son los responsables. Todos los issues serán creados por Carlos o Guillermo y cerrados por el responsable del proyecto, Guillermo. 
+
+**4. Tareas**
+
+- Guillermo configurará Maven para tener una base donde subir la documentación de las diferentes iteraciones
+
+**5. Puntos para la próxima reunión**
+
+- Establecer las diferentes ramas de Git
+- Acordar la configuración de versiones
+
+**6. Próxima reunión**
+
+- Martes 8/11/2022 - 20:15h
+
+**7. Ruegos y preguntas**
+
+No ha habido ningún ruego o pregunta que tratar.
+
+**ASISTENTES**
+
+* Guillermo Santos Molero
+
+* Benedicto Tapetado Díaz
+
+* Jorge López Villamayor 
+
+* Alonso Villamayor Moreno
+
+* Víctor Ortega Gómez 
+
+* Carlos Romero Navarro
+
+***
