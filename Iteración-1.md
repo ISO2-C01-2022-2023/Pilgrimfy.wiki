@@ -20,6 +20,10 @@ Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 * Vista: IU_ClienteLogin, en esta interfaz el usuario podrá rellenar el formulario y enviar la petición submit.
 * Controlador: Contralador_ClienteLogin que recibirá la petición de la interfaz y actuará en consecuencia.
 
-![image](https://user-images.githubusercontent.com/115094288/200190565-d837f025-c1fb-42ce-81fa-8431365c3177.png)
+El diagrama de clase referente a este caso de uso con el patrón MVC sería el siguiente:
+
+
+![](https://user-images.githubusercontent.com/115094288/200190623-7018b3a4-a884-4c9d-8ad5-c5184af0feaf.png)
+
 
 
