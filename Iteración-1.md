@@ -23,6 +23,7 @@ Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 El diagrama de clase referente a este caso de uso con el patrón MVC sería el siguiente:
 
 
+
 ![](https://user-images.githubusercontent.com/115094288/200190623-7018b3a4-a884-4c9d-8ad5-c5184af0feaf.png)
 
 
