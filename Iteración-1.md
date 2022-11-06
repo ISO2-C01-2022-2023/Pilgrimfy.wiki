@@ -18,7 +18,8 @@ Realizado por Benedicto Tapetado y Guillermo Santos a 6 de noviembre.
 Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 * Modelo: Dispondremos de un objeto de acceso a datos (DAO) llamado DAO_Cliente que estará conectado con la tabla correspondiente de nuestra base de datos.
 * Vista: IU_ClienteLogin, en esta interfaz el usuario podrá rellenar el formulario y enviar la petición submit.
-* Controlador: contralador_ClienteLogin que recibirá la petición de la interfaz y actuará en consecuencia.
+* Controlador: Contralador_ClienteLogin que recibirá la petición de la interfaz y actuará en consecuencia.
 
+![image](https://user-images.githubusercontent.com/115094288/200190565-d837f025-c1fb-42ce-81fa-8431365c3177.png)
 
 
