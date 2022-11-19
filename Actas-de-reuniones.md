@@ -274,6 +274,7 @@ En esta revisión, analizamos el resultado del trabajo propuesto por Guillermo y
 Ocurre un problema, ya que no se dieron cuenta y lo hicieron en una versión anterior, por lo que durante la reunión actualizan Visual Paradigm a la versión acordada en reuniones anteriores, la 17.0. Tras solucionar este conflicto, se procede a subir el archivo a GitHub y cerrar el Issue correspondiente.
 
 **3. Uso de los issues**
+
 Tras una breve explicación del uso de los Issues, establecemos que:
 Cada fase de cada iteración tendrá un issue correspondiente, con quiénes son los responsables. Todos los issues serán creados por Carlos o Guillermo y cerrados por el responsable del proyecto, Guillermo. 
 
@@ -288,9 +289,136 @@ Cada fase de cada iteración tendrá un issue correspondiente, con quiénes son 
 
 **6. Próxima reunión**
 
-- Martes 8/11/2022 - 20:15h
+- Jueves 10/11/2022 - 20:15h
 
 **7. Ruegos y preguntas**
+
+No ha habido ningún ruego o pregunta que tratar.
+
+**ASISTENTES**
+
+* Guillermo Santos Molero
+
+* Benedicto Tapetado Díaz
+
+* Jorge López Villamayor 
+
+* Alonso Villamayor Moreno
+
+* Víctor Ortega Gómez 
+
+* Carlos Romero Navarro
+
+***
+
+# REUNIÓN 6ª (10-11-2022)
+
+**PUNTOS DEL DÍA**
+
+	1. Actualización del calendario
+	2. Establecimiento de los requisitos no funcionales
+	3. Tareas 
+	4. Puntos para la próxima reunión
+	5. Próxima reunión
+	6. Ruegos y preguntas
+
+**1. Actualización del calendario**
+
+Tras unas conversaciones con el cliente, se ve conveniente cambiar la planificación, para adaptarse a las nueva exigencia de este, que es la gestión de la calidad. Por ello, se actualiza añadiendo el tiempo correspondiente a la implementación de esta característica. 
+Por la forma de desarrollo del equipo no implica retrasos en la fecha de entrega.
+
+**2. Establecimiento de los requisitos no funcionales**
+
+Pese a estar en una fase media del proyecto, se cree necesario establecer unos requisitos no funcionales para que, a la hora de realizar el proyecto en sus distintas partes, se tengan en cuenta y podamos cumplir con mayor calidad los objetivos de este. 
+Por ello, tras un análisis del sistema a desarrollar y habiendo conversado con el cliente, hemos establecido los siguientes requisitos no funcionales:
+
+- Encriptar contraseña del login con función md5
+- Se tendrá en cuenta el rendimiento durante la realización de todos los requisitos funcionales (Ej: A la hora de hacer una consulta a la base de datos en vez de traerte el bloque entero hacer una consulta paginada)
+- La interfaz de usuario será lo más intuitiva posible para todos los posibles usuarios
+- Confidencialidad de datos personales de un usuario respecto al resto del sistema (Ej: un negocio no se mostrará a otras personas que no sea el dueño)
+- Se tratará de que el software este lo más estructurado y modularizado posible para una posible expansión o actualización de las funcionalidades
+- La aplicación será compatible tanto como con dispositivos móviles Android y iOS, también será desplegada en el dominio web del cliente
+
+**3. Tareas** 
+
+- La representación del calendario queda a cargo de Jorge y Alonso.
+
+**4. Puntos para la próxima reunión**
+
+- Se estudiará por el equipo de desarrollo el uso e implementación de la herramienta Maven en el proyecto.
+- Queda pendiente para la siguiente reunión realizar dicha implementación.
+
+**5. Próxima reunión**
+
+- Jueves 17/11/2022 - 20:15h
+
+**6. Ruegos y preguntas**
+
+No ha habido ningún ruego o pregunta que tratar.
+
+**ASISTENTES**
+
+* Guillermo Santos Molero
+
+* Benedicto Tapetado Díaz
+
+* Jorge López Villamayor 
+
+* Alonso Villamayor Moreno
+
+* Víctor Ortega Gómez 
+
+* Carlos Romero Navarro
+
+***
+
+# REUNIÓN 7ª (17/10/2022)
+
+**PUNTOS DEL DÍA**
+
+	1. Actualización del calendario
+	2. Configuración de Maven por el equipo
+	3. Acuerdo de versiones
+	4. Puntos para la próxima reunión
+	5. Próxima reunión
+	6. Ruegos y preguntas
+
+**1. Actualización del calendario**
+
+Tras una conversación con el cliente, se nos explica que la forma de trabajo que habíamos planteado es errónea, ya que no podríamos avanzar de forma correcta en cada una de la iteraciones si no cambiábamos esta. Por ello, se plantea una nueva planificación, sin solapamiento de iteraciones y reduciendo las horas, para que podamos dedicar todo el esfuerzo a cada una de las iteraciones de forma exclusiva. 
+Con ese cambio, la planificación quedaría de la siguiente forma:
+
+
+![image](https://user-images.githubusercontent.com/92088673/202865647-61b0c704-472a-415a-b777-8712c035f8a2.png)
+![image](https://user-images.githubusercontent.com/92088673/202865675-4a6e679f-e497-46c9-9d4b-3dc3a0d54c26.png)
+
+**2. Configuración de Maven por el equipo**
+
+Como se planificó en la reunión anterior, comenzamos a configurar Maven para poder comenzar el proyecto. Por esto se dedica 1 hora en la reunión a que todos los miembros del equipo instalen y dispongan en sus ordenadores la herramienta. 
+Tras algunos problemas de instalación por incompatibilidades en el IDE(Eclipse) de Guillermo, conseguimos instalarlo.
+
+**3. Acuerdo de versiones**
+
+Antes de comenzar la ejecución del proyecto, establecemos las bases para el versionado de las distintas dependencias del proyecto (documentación, planificación...).
+Decidimos usar el formato Major.Minor.Parche, que funcionará de la siguiente manera:
+- Major: Se incrementará cuando se termina cada ciclo completo de desarrollo.
+- Minor: Se incrementará cuando se termine cada iteración completa.
+- Parches: Se usará para los pequeños cambios que puedan surgir durante el proyecto en cada uno de sus componentes.
+
+Esta información de las versiones se extiende en el apartado de la Iteración #0 Gestión del Proyecto
+
+**4. Puntos para la próxima reunión**
+
+- Revisión de la iteración en curso 
+- Revisión de tareas y funcionamiento de las pruebas
+
+**5. Próxima reunión**
+
+Dos posibles fechas, a concretar por disponibilidad:
+- Martes 22/11/2022
+- Jueves 24/11/2022
+
+**6. Ruegos y preguntas**
 
 No ha habido ningún ruego o pregunta que tratar.
 
