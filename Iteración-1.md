@@ -2,7 +2,7 @@ En esta iteración tratamos el primer caso de uso correspondiente al requisito f
 
 ## Requisitos
 
-Realizado por Benedicto Tapetado y Guillermo Santos a 6 de noviembre.
+Realizado por Benedicto Tapetado y Guillermo Santos a 7 de noviembre.
 
 En primer lugar debemos recordar que contamos con tres actores en nuestro sistemas (Peregrino, Negocio y administrador).
 
@@ -13,7 +13,7 @@ El usuario podrá validar sus datos a través de un formulario, que cotejará lo
 
 ## Análisis
 
-Realizado por Benedicto Tapetado y Guillermo Santos a 6 de noviembre.
+Realizado por Benedicto Tapetado y Guillermo Santos a 8 de noviembre.
 
 Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 * Modelo: Dispondremos de un objeto de acceso a datos (DAO) llamado DAO_Cliente que estará conectado con la tabla correspondiente de nuestra base de datos.
