@@ -29,5 +29,6 @@ Para la fase de análisis seguimos el modelo vista-controlador:
 A continuación se muestran los diagramas correspondientes:
 
 - El siguiente diagrama corresponde al análisis de la Iteración 2
-![image](https://user-images.githubusercontent.com/115094288/205633512-d5c70965-1e5d-4b74-b883-a649c9936baa.jpeg)
+
+![image](https://user-images.githubusercontent.com/115094288/205634273-ff8561ca-c14e-4827-b80e-b04475cbaa97.jpeg)
 
