@@ -1,6 +1,6 @@
 # Requisitos
 
-Realizado por Carlos Romero y Víctor Ortega a día 8 de noviembre. 
+Realizado por Carlos Romero y Víctor Ortega a día 27 de noviembre. 
 
 En esta iteración se gestionarán cuestiones relacionadas con la gestión del perfil de un Negocio.
 Por lo tanto, los requisitos detectados son:
@@ -11,7 +11,7 @@ Por lo tanto, los requisitos detectados son:
 
 # Análisis 
 
-Realizado por Carlos Romero y Víctor Ortega a día 8 de noviembre.
+Realizado por Carlos Romero y Víctor Ortega a día 28 de noviembre.
 
 Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 
