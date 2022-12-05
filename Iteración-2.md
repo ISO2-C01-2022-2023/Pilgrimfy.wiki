@@ -17,6 +17,7 @@ El pelegrino debe ser capaz de:
 # Análisis 
 
 Realizado por Jorge y Alonso (10 de noviembre).
+
 Para la fase de análisis seguimos el modelo vista-controlador:
 
 *Vista: Employee_IU, una clase que interactuará con el empleado.
