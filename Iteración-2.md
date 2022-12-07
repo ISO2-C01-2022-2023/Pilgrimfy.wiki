@@ -35,3 +35,6 @@ A continuación se muestran los diagramas correspondientes:
 
 # Diseño
 
+![WhatsApp Image 2022-12-07 at 21 16 54](https://user-images.githubusercontent.com/92174955/206286786-0202a856-0409-45fd-9acc-3008593518db.jpeg)
+
+
