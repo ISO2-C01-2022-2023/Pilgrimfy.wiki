@@ -33,4 +33,10 @@ A continuación se muestran los diagramas correspondientes:
 - Mostrar la información del perfil de negocio
 ![image](https://user-images.githubusercontent.com/92088673/201171171-5abf90bf-0504-4173-8ec6-22735a0b2422.png)
 
+# Diseño
+
+![image](https://user-images.githubusercontent.com/115094288/206285694-ed0fd21c-4dab-4b2b-aff1-c640b41f53e2.png)
+![image](https://user-images.githubusercontent.com/115094288/206285751-c1e1c619-7390-42b2-828a-3b00fdfeb336.png)
+![image](https://user-images.githubusercontent.com/115094288/206285822-1192d896-4c6a-4123-9054-3299808e43d7.png)
+
 
