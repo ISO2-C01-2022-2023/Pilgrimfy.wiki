@@ -33,3 +33,5 @@ A continuación se muestran los diagramas correspondientes:
 
 ![image](https://user-images.githubusercontent.com/115094288/205634273-ff8561ca-c14e-4827-b80e-b04475cbaa97.jpeg)
 
+# Diseño
+
