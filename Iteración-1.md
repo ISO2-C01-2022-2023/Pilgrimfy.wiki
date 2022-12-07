@@ -26,5 +26,9 @@ El diagrama de clase referente a este caso de uso con el patrón MVC sería el s
 
 ![](https://user-images.githubusercontent.com/115094288/200190623-7018b3a4-a884-4c9d-8ad5-c5184af0feaf.png)
 
+## Diseño
 
+![image](https://user-images.githubusercontent.com/115094288/206285319-306c140a-632f-4322-9604-bebde258b3e0.png)
+![image](https://user-images.githubusercontent.com/115094288/206285401-ec980b43-f2bc-44b5-97c6-502b8b6d0131.png)
+![image](https://user-images.githubusercontent.com/115094288/206285480-2b9be087-1b16-4ce6-a1ee-8cff4a33534a.png)
 
