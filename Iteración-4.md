@@ -18,4 +18,6 @@ Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 * Controlador: Contralador_PeregrinoInfoCaminos que recibirá la petición de la interfaz y actuará en consecuencia.
 
 El diagrama de clase referente a este caso de uso con el patrón MVC sería el siguiente:
+
+
 ![image](https://user-images.githubusercontent.com/115094288/206280399-44c1c0f2-46a4-4ce6-94bc-340b11338195.png)
