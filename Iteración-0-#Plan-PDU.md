@@ -119,7 +119,7 @@ Esta es creada en el marco del PDU y teniendo en cuenta la jornada semanal de 40
 _Estimación Cliente_
 |RF|CDU|PRIORIDAD|REQUISITOS|ANÁLISIS|DISEÑO|IMPLEMENTACIÓN|PRUEBAS|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|RF1|CDU1|1|3h|6h|14h|10h|5h|
+|RF1|CDU1|1|3h|6h|8h|12h|5h|
 |RF2|CDU2|2|3h|4h|7h|8h|7h|
 |RF3|CDU3|2|2h|4h|7h|8h|7h|
 |RF4|CDU4|3|2h|2h|6h|12h|5h|
@@ -130,7 +130,7 @@ _Estimación Cliente_
 _Estimación Servidor_
 |RF|CDU|PRIORIDAD|REQUISITOS|ANÁLISIS|DISEÑO|IMPLEMENTACIÓN|PRUEBAS|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|RF1|CDU1|1|5h|9h|16h|20h|10h|
+|RF1|CDU1|1|5h|9h|10h|21h|10h|
 |RF2|CDU2|2|2h|6h|7h|12h|7h|
 |RF3|CDU3|2|4h|6h|9h|12h|7h|
 |RF4|CDU4|3|2h|4h|4h|8h|3h|
