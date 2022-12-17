@@ -37,24 +37,24 @@ A continuación se muestran los diagramas correspondientes:
 
 ![WhatsApp Image 2022-12-07 at 21 16 54](https://user-images.githubusercontent.com/92174955/206286786-0202a856-0409-45fd-9acc-3008593518db.jpeg)
 
-#Implementación
+# Implementación
 
 Realizado por Carlos y Víctor (1 de Diciembre)
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
-##Capa de Presentación
-*IU_AddReserva
-*IU_BorrarReserva
-*IU_ModificarReserva
-*IU_MostrarInfoReservas
-##Capa de Dominio
-*GestorReserva
-*Negocio 
-*Reserva 
-*Usuario 
-##Capa de Persistencia
-*DAO_Negocio
-*DAO_Reserva
-*DAO_Usuario
+## Capa de Presentación
+* IU_AddReserva
+* IU_BorrarReserva
+* IU_ModificarReserva
+* IU_MostrarInfoReservas
+## Capa de Dominio
+* GestorReserva
+* Negocio 
+* Reserva 
+* Usuario 
+## Capa de Persistencia
+* DAO_Negocio
+* DAO_Reserva
+* DAO_Usuario
 
 
