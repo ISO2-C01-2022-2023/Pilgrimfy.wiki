@@ -1,2 +1,122 @@
+# 1. EQUIPO
 
-***
+El equipo está compuesto de seis integrantes que no han trabajado anteriormente en ningún proyecto en común. Este equipo es multidisciplinar, lo que quiere decir que las tareas dentro de cada iteración, se turnarán, para no saturar a ninguno y que todos se puedan poner en la piel de sus compañeros. Esto fomenta la cohesión del grupo y mejora la empatía entre sus componentes. 
+
+El equipo trabajará en parejas, formadas por afinidad, ya que algunas sí que habían trabajado juntas en otros proyectos. Las parejas son:
+
+- Guillermo Santos Molero y Benedicto Tapetado Díaz
+
+- Alonso Villamayor Moreno y Jorge López Villamayor
+
+- Víctor Ortega Gómez y Carlos Romero Navarro
+
+Con esto, cualquiera de cada miembro de la pareja de trabajo se hace responsable de lo subido durante cada incremento, siendo considerado como trabajo de ambos. 
+
+De la misma forma, se votan y aprueban en acta, el responsable y secretario del equipo de trabajo. Estos son:
+
+- Responsable del proyecto - Guillermo Santos Molero: Encargado de aceptar los pull request y realizar los merge a la rama main. También tiene el deber de tomar decisiones para el proyecto, cuando el equipo no se ponga de acuerdo, nunca por su cuenta. Por último, es la persona de contacto con el cliente. 
+
+- Secretario - Carlos Romero Navarro: Encargado de realizar la documentación general y las actas de las reuniones, así como revisar la documentación subida a la wiki en busca de errores que no cumplan la trazabilidad del proyecto.
+
+# 2. REQUISITOS FUNCIONALES
+
+Tras el análisis exhaustivo de la documentación aportada por el cliente, el equipo decide trabajar con requisitos funcionales que trabajen áreas generales del sistema. De esta forma, en cada requisito se podrá expandir en diversas funcionalidades, siempre en el marco de cumplimiento de este. Para mayor organización, los requisitos se han dividido en tres secciones, dependiendo al actor que las vaya a usar/necesitar. 
+Así, los requisitos son:
+
+- Uso general:
+	- RF1: Login
+	
+- Para los dueños de negocios:
+	- RF2: Gestión de reservas
+	- RF3: Gestión de negocios
+
+- Para los peregrinos:
+	- RF4: Informarse sobre los caminos
+	- RF5: Planificar las etapas
+	- RF6: Filtrar los recursos del destino o de la ubicación que está
+	- RF7: Mostrar la información de la etapa en curso y sobre las etapas en curso
+	
+- Para la administración:
+	- RF8: Gestión de estadísticas
+
+**Actualización**
+Tras la reunión   , se decide reducir el número de requisitos, con el objetivo de disminuir el número de iteraciones y llegar a tiempo a la fecha de entrega. Con esto, se hace un análisis con el cliente y se decide eliminar el RF6 "Filtrar los recursos del destino o de la ubicación que está", que no considera importante para una primera release del sistema y la lista queda de la siguiente forma:
+
+- Uso general:
+	- RF1: Login
+	
+- Para los dueños de negocios:
+	- RF2: Gestión de reservas
+	- RF3: Gestión de negocios
+
+- Para los peregrinos:
+	- RF4: Informarse sobre los caminos
+	- RF5: Planificar las etapas
+	- RF6: Mostrar la información de la etapa en curso y sobre las etapas en curso
+	
+- Para la administración:
+	- RF7: Gestión de estadísticas
+
+
+# 3. ARQUITECTURA DEL SISTEMA
+
+Teniendo en cuenta la naturaleza del sistema, donde tendremos diferentes usuarios que se conectarán de forma al remota al sistema (ya que es una página web la que ofrece el servicio) creemos que la forma más natural de realizarlo es una arquitectura cliente-servidor. Así, los distintos tipos de clientes que accederán, podrán tener un sólo sitio para todos, que se diversificará dependiendo de su rol. Aparte, podremos separar la vista de los controladores y la base de datos, que residirán en el servidor. 
+
+# 4. CASOS DE USO E ITERACIONES
+
+Para la gestión de los casos de uso y sus correspondientes iteraciones, el cliente nos pidió expresamente que trabajásemos en un solo CDU por iteración. De esta forma, cada caso de uso está unido a una iteración. A cada una de las iteraciones se ha asignado una prioridad en vista de su nivel de necesidad en el proyecto. Así, las prioridades han quedado:
+
+- **Prioridad 1:**
+	- RF1 (Login): Este tiene la mayor prioridad porque es esencial para el funcionamiento del sistema. Sin login nos podríamos acceder a ninguna de las demás funcionalidades. Además, el sistema de roles no podría implementarse sin esto, ya que es básico para el desempeño de su función. 
+
+- **Prioridad 2:**	
+	- RF2 (Gestión de reservas)
+	- RF3 (Gestión de negocios)
+	Se eligen estos dos casos, relacionados con los negocios, para poder tener una base sobre la que en un futuro el actor peregrino podrá interactuar, ya que será estos negocios los que podrá visitar durante su viaje.
+
+- **Prioridad 3:**
+	- RF4 (Informarse sobre los caminos)
+	- RF5 (Planificar las etapas)
+	- RF6 (Mostrar la información de la etapa en curso y sobre las etapas en curso)
+	Se eligen esta serie de casos en esta prioridad porque es la siguiente fase del sistema, ya que los peregrinos ya tendrían una base sobre la que viajar, que se ha desarrollado en la prioridad anterior.
+
+
+- **Prioridad 4:**
+	- RF7 (Gestión de estadísticas): Por último, se desarrolla la gestión de estadísticas del administrador, que pese a ser algo importante para la gestionar todo el sistema, no se puede implementar hasta no tener el resto del sistema terminado, ya que esta parte trabaja recogiendo datos del resto del sistema. 
+
+En resumen, podemos ver las prioridades en la siguiente tabla:
+
+| RF | CDU | ITERACIÓN | PRIORIDAD | FUNCIÓN | 
+| :---:| :----:|:-----------:|:-----------:|:---------:|
+| RF1 | CDU1 | It1 | 1 | Login |
+| RF2 | CDU2 | It2 | 2 | Gestión de reservas |
+| RF3 | CDU3 | It3 | 2 | Gestión de negocios |
+| RF4 | CDU4 | It4 | 3 | Informarse sobre los caminos |
+| RF5 | CDU5 | It5 | 3 | Planificar las etapas |
+| RF6 | CDU6 | It6 | 3 | Mostrar la información de la etapa en curso y sobre las etapas en curso |
+| RF7 | CDU7 | It7 | 4 | Gestión de estadísticas |
+
+# 5. DIAGRAMA DE CASOS DE USO GENERAL
+
+Los diagramas de casos de uso generales fueron creados y aprobados en acta a día 3/11/2022, en la 5ª reunión del equipo. Estos son los siguientes:
+
+**Diagrama general Aplicación servidor**
+![image](https://user-images.githubusercontent.com/92088673/208236716-84235531-fe66-4a2d-b070-6d081b87a2e2.png)
+
+**Diagrama general negocio**
+![image](https://user-images.githubusercontent.com/92088673/208236729-067e69f3-d97d-4e55-8629-d63c24cbd279.png)
+
+**Diagrama general peregrino**
+![image](https://user-images.githubusercontent.com/92088673/208236741-4f80ec9a-c729-45ec-b7f9-cebfb5b651ea.png)
+
+**Diagrama general administrador**
+![image](https://user-images.githubusercontent.com/92088673/208236752-e0ba61d7-2646-49ce-b32c-9bec3b57cc38.png)
+
+# 6. ESTIMACIÓN DEL TIEMPO DEL PROYECTO
+
+
+
+# 7. ESTIMACIÓN DEL COSTE DEL PROYECTO
+
+# 8. CONCLUSIONES
+
