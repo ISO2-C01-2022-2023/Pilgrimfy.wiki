@@ -114,6 +114,32 @@ Los diagramas de casos de uso generales fueron creados y aprobados en acta a dí
 
 # 6. ESTIMACIÓN DEL TIEMPO DEL PROYECTO
 
+Esta es creada en el marco del PDU y teniendo en cuenta la jornada semanal de 40h/persona. Cada una de las fases trabajadas por una de las parejas en cada iteración, se dividirán las horas totales entre dos, por lo que se verá a continuación es el tiempo total de trabajo. El tiempo ha sido estimado en función de lo que le ha llevado a los miembros del equipo en otros proyectos similares:
+
+_Estimación Cliente_
+|RF|CDU|PRIORIDAD|REQUISITOS|ANÁLISIS|DISEÑO|IMPLEMENTACIÓN|PRUEBAS|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|RF1|CDU1|1|3h|6h|14h|10h|5h|
+|RF2|CDU2|2|3h|4h|7h|8h|7h|
+|RF3|CDU3|2|2h|4h|7h|8h|7h|
+|RF4|CDU4|3|2h|2h|6h|12h|5h|
+|RF5|CDU5|3|1h|2h|5h|8h|5h|
+|RF6|CDU6|3|1h|2h|6h|6h|4h|
+|RF7|CDU7|4|1h|2h|4h|5h|3h|
+
+_Estimación Servidor_
+|RF|CDU|PRIORIDAD|REQUISITOS|ANÁLISIS|DISEÑO|IMPLEMENTACIÓN|PRUEBAS|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|RF1|CDU1|1|5h|9h|16h|20h|10h|
+|RF2|CDU2|2|2h|6h|7h|12h|7h|
+|RF3|CDU3|2|4h|6h|9h|12h|7h|
+|RF4|CDU4|3|2h|4h|4h|8h|3h|
+|RF5|CDU5|3|1h|4h|7h|10h|5h|
+|RF6|CDU6|3|1h|2h|2h|4h|4h|
+|RF7|CDU7|4|1h|4h|8h|11h|7h|
+
+El tiempo total estimado, con estos tiempos, sería de 705h, o lo que es lo mismo, 28 jornadas de trabajo. Esto se ha calculado con el esfuerzo de todo el equipo. Sabiendo esto, la iteración 7 debería terminar el día 16 de diciembre. Si asumimos 5 días más para la iteración n, tendría una duración de 745h. En la siguiente imagen se puede apreciar el reparto, dentro del marco de la planificación general del proyecto.
+
 
 
 # 7. ESTIMACIÓN DEL COSTE DEL PROYECTO
