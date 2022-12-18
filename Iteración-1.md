@@ -32,3 +32,18 @@ El diagrama de clase referente a este caso de uso con el patrón MVC sería el s
 ![image](https://user-images.githubusercontent.com/115094288/206285401-ec980b43-f2bc-44b5-97c6-502b8b6d0131.png)
 ![image](https://user-images.githubusercontent.com/115094288/206285480-2b9be087-1b16-4ce6-a1ee-8cff4a33534a.png)
 
+## Pruebas
+
+Realizadas por Víctor Ortega Gómez y Carlos Romero Navarro a 21 de noviembre
+
+Las pruebas de la primera iteración fueron realizadas después de la formación en testing, que hizo que el equipo generase en primer momento un informe de pruebas, en el que se incluyen los parámetros analizados, los posibles valores de entrada, la cobertura elegida y los casos de prueba.
+A continuación, se muestran extractos del archivo que muestran este informe:
+
+
+![image](https://user-images.githubusercontent.com/92088673/208314597-058bac54-ae12-42c1-90d9-b3d630a87427.png)
+
+
+![image](https://user-images.githubusercontent.com/92088673/208314609-4e79724c-faf5-4aa1-8ed0-a6cd8a48a297.png)
+
+![image](https://user-images.githubusercontent.com/92088673/208314618-d4c8f22b-d001-4b05-857b-8eca6c4fbb26.png)
+![image](https://user-images.githubusercontent.com/92088673/208314632-f5cdacf3-d42e-48ba-b412-b67a1cd67c2e.png)
