@@ -19,5 +19,18 @@ Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 
 El diagrama de clase referente a este caso de uso con el patrón MVC sería el siguiente:
 
-
 ![image](https://user-images.githubusercontent.com/115094288/206280399-44c1c0f2-46a4-4ce6-94bc-340b11338195.png)
+
+## Pruebas
+
+Realizadas por Víctor Ortega Gómez y Carlos Romero Navarro a 10 de diciembre.
+
+Para las pruebas del sistema de información sobre los caminos, se plantean 4 clases de pruebas, una por cada clase actora en el CDU.
+Las clases serían las siguientes:
+`IU_PeregrinoInfoCaminosTest: Para el comprobar el funcionamiento de la interfaz`
+
+`controladorPeregrinoInfoCaminosTest: Para comprobar el gestor del dominio `
+
+`DAO_CaminoTest: Para comprobar el acceso a base de datos`
+
+`ClienteTest: Para comprobar los cambios del cliente`
