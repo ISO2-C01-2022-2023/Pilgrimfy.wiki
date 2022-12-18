@@ -39,4 +39,28 @@ A continuación se muestran los diagramas correspondientes:
 ![image](https://user-images.githubusercontent.com/115094288/206285751-c1e1c619-7390-42b2-828a-3b00fdfeb336.png)
 ![image](https://user-images.githubusercontent.com/115094288/206285822-1192d896-4c6a-4123-9054-3299808e43d7.png)
 
+# Implementación
+
+Realizado por Benedicto Tapetado y Guillermo Santos a 6 de diciembre.
+
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+## Capa de Presentación
+* IU_Añadir
+* IU_BorrarNegocio
+* IU_Editar
+* IU_MostrarInfoNegocio
+## Capa de Dominio
+* control_AñadirNuevoNegocio
+* control_BorrarPerfilNegocio
+* control_EditarInfoNegocio
+* control_MostrarPlazas
+* control_MostrarGanancias
+* control_MostrarPeregrinos
+* Negocio
+## Capa de Persistencia
+* DAO_Negocio
+
+# Pruebas
+
+Realizado por Jorge López y Alonso Villamayor a 6 de diciembre.
 
