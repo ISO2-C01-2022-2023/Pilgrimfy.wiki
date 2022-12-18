@@ -25,7 +25,7 @@ El diagrama de clase referente a este caso de uso con el patrón MVC sería el s
 ![](https://user-images.githubusercontent.com/115094288/200190623-7018b3a4-a884-4c9d-8ad5-c5184af0feaf.png)
 
 # Diseño
-Realizado por Jorge y Alonso ().
+Realizado por Jorge López y Alonso Villamayor a 10 de noviembre.
 
 ![image](https://user-images.githubusercontent.com/115094288/206285319-306c140a-632f-4322-9604-bebde258b3e0.png)
 ![image](https://user-images.githubusercontent.com/115094288/206285401-ec980b43-f2bc-44b5-97c6-502b8b6d0131.png)
@@ -33,7 +33,7 @@ Realizado por Jorge y Alonso ().
 
 # Implementación
 
-Realizado por Jorge y Alonso ().
+Realizado por Jorge López y Alonso Villamayor a 17 de noviembre.
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
 ### Capa de Presentación
