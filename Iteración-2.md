@@ -34,7 +34,7 @@ A continuación se muestran los diagramas correspondientes:
 ![image](https://user-images.githubusercontent.com/115094288/205634273-ff8561ca-c14e-4827-b80e-b04475cbaa97.jpeg)
 
 # Diseño
-Realizado por Carlos y Víctor (1 de Diciembre)
+Realizado por Carlos y Víctor (25 de Noviembre)
 
 ![WhatsApp Image 2022-12-07 at 21 16 54](https://user-images.githubusercontent.com/92174955/206286786-0202a856-0409-45fd-9acc-3008593518db.jpeg)
 
