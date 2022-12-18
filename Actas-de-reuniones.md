@@ -372,7 +372,7 @@ No ha habido ningún ruego o pregunta que tratar.
 
 ***
 
-# REUNIÓN 7ª (17/10/2022)
+# REUNIÓN 7ª (17-11-2022)
 
 **PUNTOS DEL DÍA**
 
