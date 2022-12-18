@@ -7,6 +7,9 @@ Hemos considerado que la nota global del equipo es de 8.5, debido a los siguient
 4. **Uso de calendario**: Hemos seguido la planificación, a pesar de los retrasos, todos han sido justificados y documentados a través de la wiki.
 5. **Buena trazabilidad**: Debido a las técnicas usadas anteriormente, el proyecto cuenta con una buena trazabilidad, dejando constancia de que parte ha desarrollado cada uno.
 ## Ejemplo con trazabilidad
+Como ejemplo para ilustrar la trazabilidad del proyecto hemos elegido la Iteración 2, correspondiente al caso de uso 2 perteneciente al requisito funcional 2 el cuál es, gestión de reservas.
+1. Requisitos:
+> * Esta parte fue realizada por Jorge y Alonso, se agregó el 22 de noviembre la pagina correspondiente a los requisitos de la iteración 2, además el commit que completa esta tarea quedo reflejado al cerrar el issue correspondiente.
 
 ## Experiencia
 # Experiencia personal
