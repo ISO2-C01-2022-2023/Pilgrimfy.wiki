@@ -1,8 +1,14 @@
 # Grupo
 ## Nota y justificación
+Hemos considerado que la nota global del equipo es de 8.5, debido a los siguientes motivos:
+1. **Uso de ramas**: Hemos utilizado las opciones de braching que nos proporciona github para seguir un buen flujo de trabajo e independizar los incrementos.
+2. **Uso de Issues**: Hemos utilizado los issues que proporciona github para repartir y organizar el trabajo entre los diferentes miembros de la organización.
+3. **Uso de la Wiki**: Mediante el uso de esta función hemos documentado todos los cambios a lo largo del proyecto, así como las diferentes reuniones organizativas realizadas durante el proyecto, también nos ha servido para documentar todo el proyecto.
+4. **Uso de calendario**: Hemos seguido la planificación, a pesar de los retrasos, todos han sido justificados y documentados a través de la wiki.
+5. **Buena trazabilidad**: Debido a las técnicas usadas anteriormente, el proyecto cuenta con una buena trazabilidad, dejando constancia de que parte ha desarrollado cada uno.
 ## Ejemplo con trazabilidad
-## Experiencia
 
+## Experiencia
 # Experiencia personal
 ## Guillermo
 ### Nota personal
