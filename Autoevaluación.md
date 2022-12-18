@@ -35,6 +35,11 @@ Uno de las aspectos fundamentales que queremos resaltar es que es muy importante
 También queremos resaltar que aprender a usar maven requiere mucho esfuerzo, por lo que es fundamental aprender su funcionamiento para poder utilizarlo en el proyecto, es útil realizar pequeñas pruebas con maven, para conocer posibles fallos cuando se aplique al proyecto real.
 
 Por último, es importante mantener una buena comunicación entre los integrantes del equipo, realizar reuniones habituales para llevar un buen seguimiento del proyecto.
+
+## Evaluación de la asignatura:
+Una de las partes que nos ha gustado de la asignatura es la utilidad que tienen herramientas de desarrollo como maven, junit o jacoco, las cuales nos permiten ahorra mucho tiempo y automatizar diferentes partes del proceso de producción software.
+
+La complejidad de las prácticas nos ha parecido asequible, no obstante, el tiempo que hemos invertido, en general, es considerablemente mayor que el que hemos invertido en otras prácticas.
  
 # Experiencia personal
 ## Guillermo
