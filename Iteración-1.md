@@ -41,7 +41,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 ### Capa de Presentación
 * IU_ClienteLogin
 
-## Servido
+## Servidor
 ### Capa de Dominio
 * Cliente
 * Servidor
