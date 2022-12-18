@@ -1,6 +1,6 @@
 En esta iteración tratamos el primer caso de uso correspondiente al requisito funcional 1 (Login). Trataremos tanto el inicio de sesión como el registro.
 
-## Requisitos
+# Requisitos
 
 Realizado por Benedicto Tapetado y Guillermo Santos a 7 de noviembre.
 
@@ -11,7 +11,7 @@ de si el cliente de la aplicación se quiere registrar como empresa o como pereg
 
 El usuario podrá validar sus datos a través de un formulario, que cotejará los datos introducidos con los existentes en el sistema. Los datos a introducir por el cliente de aplicación serán su email y la contraseña.
 
-## Análisis
+# Análisis
 
 Realizado por Benedicto Tapetado y Guillermo Santos a 8 de noviembre.
 
@@ -45,7 +45,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 ## Capa de Persistencia
 * DAO_Cliente
 
-## Pruebas
+# Pruebas
 
 Realizadas por Víctor Ortega Gómez y Carlos Romero Navarro a 21 de noviembre
 
