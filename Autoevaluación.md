@@ -53,7 +53,19 @@ La complejidad de las prácticas nos ha parecido asequible, no obstante, el tiem
 ### ¿Cómo he crecido como ingeniero software?
 ## Jorge
 ### Nota personal
+Durante esta práctica he podido mejorar mi faceta de analista y de implementador. Además he aprendido más acerca de como enfrentarme a problemas, que pueden surgir durante el trabajo en equipo.
 ### ¿Cómo he crecido como ingeniero software?
+He aprendido a: 
+- A desenvolverme en git
+- A manejar la wiki 
+- A organizar un proyecto mediante issues y tareas
+- A manejar los pull requests, merge y correción de inconsistencias
+- A manejar un poco git en consola
+- A saber cómo funciona el sistema de commit y branching de git 
+- A manejar maven
+- A cómo automatizar generación de documentación de testing y mantenimiento
+- A utilizar JUnit
+- A realizar testing y visualizar cobertura y posibles errores
 ## Víctor
 ### Nota personal
 ### ¿Cómo he crecido como ingeniero software?
