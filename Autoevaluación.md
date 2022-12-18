@@ -10,6 +10,7 @@ Hemos considerado que la nota global del equipo es de 8.5, debido a los siguient
 Como ejemplo para ilustrar la trazabilidad del proyecto hemos elegido la Iteración 2, correspondiente al caso de uso 2 perteneciente al requisito funcional 2 el cuál es, gestión de reservas.
 1. Requisitos:
 > * Esta parte fue realizada por Jorge y Alonso, se agregó el 22 de noviembre la pagina correspondiente a los requisitos de la iteración 2, además el commit que completa esta tarea quedo reflejado al cerrar el issue correspondiente.
+2. Análisis:
 
 ## Experiencia
 # Experiencia personal
