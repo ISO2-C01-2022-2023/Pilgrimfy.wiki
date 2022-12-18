@@ -36,13 +36,13 @@ Realizado por Jorge y Alonso ().
 Realizado por Jorge y Alonso ().
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
-## Capa de Presentación
+### Capa de Presentación
 * IU_ClienteLogin
-## Capa de Dominio
+### Capa de Dominio
 * Cliente
 * Servidor
 * Controlador_Cliente
-## Capa de Persistencia
+### Capa de Persistencia
 * DAO_Cliente
 
 # Pruebas
