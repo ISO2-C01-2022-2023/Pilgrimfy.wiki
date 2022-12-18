@@ -35,6 +35,22 @@ Teniendo en cuenta lo anterior, las versiones, con sus fases correspondientes se
 
 Los merges entre ramas con la rama main, se realizarán de la siguiente forma:
 
+1. 21 de noviembre: Para la iteración 1, se generarán todos los componentes en la rama It1 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con el Login.
+
+2. 25 de noviembre: Para la iteración 2, se generarán todos los componentes en la rama It2 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con la Gestión de reservas.
+
+3. 2 de diciembre: Para la iteración 3, se generarán todos los componentes en la rama It3 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con la Gestión de negocios.
+
+4. 6 de diciembre: Para la iteración 4, se generarán todos los componentes en la rama It4 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con la Información sobre los caminos.
+
+5. 9 de diciembre: Para la iteración 5, se generarán todos los componentes en la rama It5 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con la Planificación de la etapa.
+
+6. 13 de diciembre: Para la iteración 6, se generarán todos los componentes en la rama It6 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con la Muestra de información de la etapa en curso.
+
+7. 16 de diciembre: Para la iteración 7, se generarán todos los componentes en la rama It7 y se combinarán con el main mediante un pull request. Así, quedará en main la funcionalidad y documentación relacionadas con la Gestión de estadísticas del administrador.
+
+8. 22 de diciembre: Para la iteración n, se generarán todos los componentes en la rama main y se pasarán a master mediante un pull request. Así, quedará en master el producto final, la versión 1.0.0.
+
 
 # 4. VERSIONADO DE LOS ARCHIVOS EN VISUAL PARADIGM
 
