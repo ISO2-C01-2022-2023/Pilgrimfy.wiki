@@ -28,6 +28,10 @@ En general las capacidades adquiridas han sido las siguientes:
 3. **Planificación y adaptación a cambios**: Por último, hemos adquirido la capacidad de seguir la planificación, así como replanificar y adaptarnos a los cambios que han ido surgiendo o los posibles retrasos que se han dado en el proyecto.
 
 Todo esto ha hecho que nos demos cuenta que en los proyectos en general uno de los aspectos más relevantes es la comunicación entre las distintas partes que componen el proyecto para conseguir los resultados esperados en la fecha esperada.
+
+## Consejos
+Uno de las aspectos fundamentales que queremos resaltar es que es muy importante llevar el trabajo al día, ya que no es muy complejo de realizar, pero requiere esfuerzo y atención. La planificación es una de las partes más importantes, pero si que requiere de trabajo diario y una dedicación continua.
+También queremos resaltar que aprender a usar maven requiere mucho esfuerzo, por lo que es fundamental aprender su funcionamiento para poder utilizarlo en el proyecto, es útil realizar pequeñas pruebas con maven, para conocer posibles fallos cuando se aplique al proyecto real. 
 # Experiencia personal
 ## Guillermo
 ### Nota personal
