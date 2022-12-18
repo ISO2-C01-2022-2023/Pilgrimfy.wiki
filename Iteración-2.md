@@ -20,12 +20,12 @@ Realizado por Jorge y Alonso (22 de noviembre).
 
 Para la fase de análisis seguimos el modelo vista-controlador:
 
-*Vista: Employee_IU, una clase que interactuará con el empleado.
+* Vista: Employee_IU, una clase que interactuará con el empleado.
 
-*Control: controlador_InfoReserva_empleado y controlador_InfoReserva_servidor. 
+* Control: controlador_InfoReserva_empleado y controlador_InfoReserva_servidor. 
 		Estas dos clases configurarán las funcionalidades de este caso de uso.
 
-*Entidad: Reserva, que implicará la persistencia.
+* Entidad: Reserva, que implicará la persistencia.
 
 A continuación se muestran los diagramas correspondientes:
 
