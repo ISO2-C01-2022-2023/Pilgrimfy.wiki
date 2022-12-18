@@ -114,7 +114,7 @@ Los diagramas de casos de uso generales fueron creados y aprobados en acta a dí
 
 # 6. ESTIMACIÓN DEL TIEMPO DEL PROYECTO
 
-Esta es creada en el marco del PDU y teniendo en cuenta la jornada semanal de 40h/persona. Cada una de las fases trabajadas por una de las parejas en cada iteración, se dividirán las horas totales entre dos, por lo que se verá a continuación es el tiempo total de trabajo. El tiempo ha sido estimado en función de lo que le ha llevado a los miembros del equipo en otros proyectos similares:
+Esta se crea en el marco del PDU y teniendo en cuenta la jornada semanal de 40h/persona. Cada una de las fases trabajadas por una de las parejas en cada iteración, se dividirán las horas totales entre dos, por lo que se verá a continuación es el tiempo total de trabajo. El tiempo ha sido estimado en función de lo que le ha llevado a los miembros del equipo en otros proyectos similares:
 
 _Estimación Cliente_
 |RF|CDU|PRIORIDAD|REQUISITOS|ANÁLISIS|DISEÑO|IMPLEMENTACIÓN|PRUEBAS|
@@ -140,9 +140,17 @@ _Estimación Servidor_
 
 El tiempo total estimado, con estos tiempos, sería de 705h, o lo que es lo mismo, 28 jornadas de trabajo. Esto se ha calculado con el esfuerzo de todo el equipo. Sabiendo esto, la iteración 7 debería terminar el día 16 de diciembre. Si asumimos 5 días más para la iteración n, tendría una duración de 745h. En la siguiente imagen se puede apreciar el reparto, dentro del marco de la planificación general del proyecto.
 
+![image](https://user-images.githubusercontent.com/92088673/208290907-069980cf-be2c-4d6c-9ddb-572794411006.png)
 
+**NOTA ACLARATORIA:** Como se puede ver en la imagen, los días 8, 9 y 10 de noviembre, el proyecto se quedó parado. Esto es debido a que la dirección se percató de que la formación del equipo era escasa. Por ello, se impartió un curso exprés sobre testing, para poder desarrollar las pruebas con efectividad.
 
 # 7. ESTIMACIÓN DEL COSTE DEL PROYECTO
 
-# 8. CONCLUSIONES
+La estimación del coste del proyecto se genera teniendo en cuenta el coste de la hora por persona, que según la 2ª reunión, es de 25€/persona. Por ello, teniendo en cuenta el total de horas (745h, como se muestra en el apartado anterior), el coste total del proyecto se estima en 9825€, incluyendo sólo las fases 1-7. Los costes asociados a la iteración 0 y n se estiman aparte, ya que se calculan como costes fijos.
 
+# 8. CONCLUSIONES
+_¿Cuánto tiempo nos llevará terminar el proyecto?_
+Como vimos en el punto 6, el tiempo total de proyecto, de forma estimada y sin tener en cuenta retrasos o problemas en el desarrollo, debería de durar 28 días laborables. Esto, como dicta el calendario de planificación, empezaría el 7 de noviembre y, terminaría el 16 de diciembre.
+
+_¿Cuánto costará el proyecto?_
+El coste del proyecto base es de 9825€. A esto hay que añadirle los costes de mantenimiento
