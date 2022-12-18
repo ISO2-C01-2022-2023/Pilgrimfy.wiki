@@ -27,6 +27,7 @@ Realizadas por Víctor Ortega Gómez y Carlos Romero Navarro a 10 de diciembre.
 
 Para las pruebas del sistema de información sobre los caminos, se plantean 4 clases de pruebas, una por cada clase actora en el CDU.
 Las clases serían las siguientes:
+
 `IU_PeregrinoInfoCaminosTest: Para el comprobar el funcionamiento de la interfaz`
 
 `controladorPeregrinoInfoCaminosTest: Para comprobar el gestor del dominio `
