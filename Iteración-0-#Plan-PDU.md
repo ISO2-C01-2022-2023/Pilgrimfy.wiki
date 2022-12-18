@@ -150,7 +150,9 @@ La estimación del coste del proyecto se genera teniendo en cuenta el coste de l
 
 # 8. CONCLUSIONES
 _¿Cuánto tiempo nos llevará terminar el proyecto?_
+
 Como vimos en el punto 6, el tiempo total de proyecto, de forma estimada y sin tener en cuenta retrasos o problemas en el desarrollo, debería de durar 28 días laborables. Esto, como dicta el calendario de planificación, empezaría el 7 de noviembre y, terminaría el 16 de diciembre.
 
 _¿Cuánto costará el proyecto?_
+
 El coste del proyecto base es de 9825€. A esto hay que añadirle los costes de mantenimiento
