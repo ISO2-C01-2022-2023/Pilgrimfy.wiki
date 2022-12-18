@@ -11,7 +11,9 @@ Como ejemplo para ilustrar la trazabilidad del proyecto hemos elegido la Iteraci
 1. Requisitos:
 > * Esta parte fue realizada por Jorge y Alonso, se agregó el 22 de noviembre la pagina correspondiente a los requisitos de la iteración 2, además el commit que completa esta tarea quedo reflejado al cerrar el issue correspondiente.
 2. Análisis:
-
+> * Esta parte ha sido realizado por Jorge y Alonso, se agregó el 22 de noviembre una pequeña explicación del análisis en la iteración 2, además se agrego la versión 0.2.0 del archivo Visual Paradigm (el archivo Visual Paradigm se va expandiendo conforme avanzan las iteraciones), el cuál se utilizará en la próxima fase del desarrollo.
+3. Diseño:
+> * Realizado por Guillermo y Benedicto
 ## Experiencia
 # Experiencia personal
 ## Guillermo
