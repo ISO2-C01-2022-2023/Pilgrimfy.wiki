@@ -44,12 +44,14 @@ A continuación se muestran los diagramas correspondientes:
 Realizado por Benedicto Tapetado y Guillermo Santos a 6 de diciembre.
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
-## Capa de Presentación
+## Cliente
+### Capa de Presentación
 * IU_Añadir
 * IU_BorrarNegocio
 * IU_Editar
 * IU_MostrarInfoNegocio
-## Capa de Dominio
+## Servidor
+### Capa de Dominio
 * control_AñadirNuevoNegocio
 * control_BorrarPerfilNegocio
 * control_EditarInfoNegocio
@@ -57,7 +59,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 * control_MostrarGanancias
 * control_MostrarPeregrinos
 * Negocio
-## Capa de Persistencia
+### Capa de Persistencia
 * DAO_Negocio
 
 # Pruebas
