@@ -21,6 +21,24 @@ El diagrama de clase referente a este caso de uso con el patrón MVC sería el s
 
 ![image](https://user-images.githubusercontent.com/115094288/206280399-44c1c0f2-46a4-4ce6-94bc-340b11338195.png)
 
+## Diseño
+Realizado por Jorge López y Alonso Villamayor a 9 de diciembre.
+
+![image](https://user-images.githubusercontent.com/115094288/208316508-2537e4b5-08d3-4072-85fb-9c03e8088ef3.png)
+
+## Implementación
+
+Realizado por Jorge López y Alonso Villamayor a 9 de diciembre.
+
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+### Capa de Presentación
+* IU_PeregrinoInfoCaminos
+### Capa de Dominio
+* Controlador_PeregrinoInfoCaminos
+* Cliente
+### Capa de Persistencia
+* DAO_Camino
+
 ## Pruebas
 
 Realizadas por Víctor Ortega Gómez y Carlos Romero Navarro a 10 de diciembre.
