@@ -37,9 +37,12 @@ Realizado por Jorge López y Alonso Villamayor a 17 de noviembre.
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
 ##Cliente
+
 ### Capa de Presentación
 * IU_ClienteLogin
+
 ##Servidor
+
 ### Capa de Dominio
 * Cliente
 * Servidor
