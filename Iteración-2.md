@@ -58,4 +58,15 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 * DAO_Reserva
 * DAO_Usuario
 
+# Pruebas
+
+Realizado por Benedicto Tapetado y Guillermo Santos a 4 de diciembre.
+
+Se ha realizado un informe de pruebas en el constan: los parámetros analizados, los posibles valores de entrada, la cobertura elegida y los casos de prueba.
+Se adjuntan fragmentos del documento agregado a la carpeta test del módulo It2:
+![image](https://user-images.githubusercontent.com/115094288/208315740-4cdf7572-3256-4f72-9fe1-548bb4bd4b5f.png)
+![image](https://user-images.githubusercontent.com/115094288/208315755-fa09974a-c014-416c-9ace-42df2fac9da4.png)
+![image](https://user-images.githubusercontent.com/115094288/208315766-b6b989f2-9658-4fba-98e1-9131c0b55c02.png)
+
+
 
