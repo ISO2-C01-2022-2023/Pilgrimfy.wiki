@@ -22,15 +22,28 @@ Para el análisis utilizaremos el patrón modelo-vista-controlador (MVC):
 
 El diagrama de clase referente a este caso de uso con el patrón MVC sería el siguiente:
 
-
-
 ![](https://user-images.githubusercontent.com/115094288/200190623-7018b3a4-a884-4c9d-8ad5-c5184af0feaf.png)
 
-## Diseño
+# Diseño
+Realizado por Jorge y Alonso ().
 
 ![image](https://user-images.githubusercontent.com/115094288/206285319-306c140a-632f-4322-9604-bebde258b3e0.png)
 ![image](https://user-images.githubusercontent.com/115094288/206285401-ec980b43-f2bc-44b5-97c6-502b8b6d0131.png)
 ![image](https://user-images.githubusercontent.com/115094288/206285480-2b9be087-1b16-4ce6-a1ee-8cff4a33534a.png)
+
+# Implementación
+
+Realizado por Jorge y Alonso ().
+
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+## Capa de Presentación
+* IU_ClienteLogin
+## Capa de Dominio
+* Cliente
+* Servidor
+* Controlador_Cliente
+## Capa de Persistencia
+* DAO_Cliente
 
 ## Pruebas
 
