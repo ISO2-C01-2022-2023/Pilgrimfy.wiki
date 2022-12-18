@@ -43,17 +43,20 @@ Realizado por Carlos y Víctor (25 de Noviembre)
 Realizado por Carlos y Víctor (1 de Diciembre)
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
-## Capa de Presentación
+## Cliente
+### Capa de Presentación
 * IU_AddReserva
 * IU_BorrarReserva
 * IU_ModificarReserva
 * IU_MostrarInfoReservas
-## Capa de Dominio
+
+## Servidor
+### Capa de Dominio
 * GestorReserva
 * Negocio 
 * Reserva 
 * Usuario 
-## Capa de Persistencia
+### Capa de Persistencia
 * DAO_Negocio
 * DAO_Reserva
 * DAO_Usuario
