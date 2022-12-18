@@ -1,6 +1,6 @@
 En esta iteración tratamos el primer caso de uso correspondiente al requisito funcional 4 (Información sobre los caminos).
 
-## Requisitos
+# Requisitos
 
 Realizado por Benedicto Tapetado y Guillermo Santos a 7 de diciembre.
 
@@ -8,7 +8,7 @@ El actor de este caso de uso será el peregrino, el cuál podrá acceder a esta 
 
 El usuario podrá seleccionar un camino de un listado, el cual tendrá que cumplir con los requisitos marcados por el peregrino, como pueden ser los kilómetros máximos, kilómetros mínimos y origen.
 
-## Análisis
+# Análisis
 
 Realizado por Benedicto Tapetado y Guillermo Santos a 7 de diciembre.
 
@@ -21,18 +21,22 @@ El diagrama de clase referente a este caso de uso con el patrón MVC sería el s
 
 ![image](https://user-images.githubusercontent.com/115094288/206280399-44c1c0f2-46a4-4ce6-94bc-340b11338195.png)
 
-## Diseño
+# Diseño
 Realizado por Jorge López y Alonso Villamayor a 9 de diciembre.
 
 ![image](https://user-images.githubusercontent.com/115094288/208316508-2537e4b5-08d3-4072-85fb-9c03e8088ef3.png)
 
-## Implementación
+# Implementación
 
 Realizado por Jorge López y Alonso Villamayor a 9 de diciembre.
 
 Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+
+## Cliente
 ### Capa de Presentación
 * IU_PeregrinoInfoCaminos
+
+## Servidor
 ### Capa de Dominio
 * Controlador_PeregrinoInfoCaminos
 * Cliente
