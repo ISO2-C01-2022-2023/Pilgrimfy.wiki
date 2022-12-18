@@ -64,3 +64,10 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 
 Realizado por Jorge López y Alonso Villamayor a 6 de diciembre.
 
+Se plantean 3 clases de pruebas:
+
+`AppTest: Para el comprobar el funcionamiento de la interfaz`
+
+`controlTest: Para comprobar el gestor de los controladores`
+
+`NegocioTest: Para comprobar los cambios del negocio`
