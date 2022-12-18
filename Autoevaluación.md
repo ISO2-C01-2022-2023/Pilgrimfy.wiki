@@ -13,7 +13,12 @@ Como ejemplo para ilustrar la trazabilidad del proyecto hemos elegido la Iteraci
 2. Análisis:
 > * Esta parte ha sido realizado por Jorge y Alonso, se agregó el 22 de noviembre una pequeña explicación del análisis en la iteración 2, además se agrego la versión 0.2.0 del archivo Visual Paradigm (el archivo Visual Paradigm se va expandiendo conforme avanzan las iteraciones), el cuál se utilizará en la próxima fase del desarrollo.
 3. Diseño:
-> * Realizado por Guillermo y Benedicto
+> * Realizado por Carlos y Víctor, se agregó el 1 de diciembre, partieron del archivo Visual Paradigm 0.2.0, en el cual agregaron el diagrama de diseño correspondiente al caso de uso, generando la versión del Visual Paradigm 0.2.1, dicha versión será utilizada en la siguiente fase para realizar la implementación.
+4. Implementación:
+> * Realizado por Carlos y Víctor, se agregó el 1 de diciembre, partieron del archivo Visual Paradigm 0.2.1, a partir del cual se generó el código fuente java, posteriormente crearon un nuevo módulo maven para agregar dicho código fuente al proyecto, por último, se configuró el fichero pom del propio módulo así como el módulo general de proyecto.
+5. Testing:
+> * Realizado por Guillermo y Benedicto, se 
+
 ## Experiencia
 # Experiencia personal
 ## Guillermo
