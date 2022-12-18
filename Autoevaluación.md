@@ -17,9 +17,17 @@ Como ejemplo para ilustrar la trazabilidad del proyecto hemos elegido la Iteraci
 4. Implementación:
 > * Realizado por Carlos y Víctor, se agregó el 1 de diciembre, partieron del archivo Visual Paradigm 0.2.1, a partir del cual se generó el código fuente java, posteriormente crearon un nuevo módulo maven para agregar dicho código fuente al proyecto, por último, se configuró el fichero pom del propio módulo así como el módulo general de proyecto.
 5. Testing:
-> * Realizado por Guillermo y Benedicto, se 
+> * Realizado por Guillermo y Benedicto, se agregaron las pruebas el día 4 de diciembre, añadieron un archivo pdf con la definición de los casos de prueba, y también 5 archivos correspondientes a los casos de prueba definidos en el archivo pdf.
+ 
+Tanto como para esta iteración como para las demás, cada fase del desarrollo esta detallada en la wiki del proyecto, y todas las tareas han tenido asociado un issue de tal manera que la trazabilidad del proyecto es total.
 
 ## Experiencia
+En general las capacidades adquiridas han sido las siguientes:
+1. **Uso del branching e issues**: hemos aprendido a realizar un proyecto siguiendo un flujo de trabajo correcto, gracias a técnicas como el branching o los issues, hemos aprendido a dividir las tareas del proyecto de manera organizada, teniendo así una mejor trazabilidad del proyecto.
+2. **Herramientas de desarrollo**: hemos aprendido a utilizar herramientas de gestión y construcción de proyectos como Maven, la cual es muy útil para tener una buena estructura y organización. También hemos utilizado otras herramientas como Junit para la automatización y programación de las pruebas, lo cual para nosotros era desconocido hasta ahora. Y por último herramientas como Jacoco para generar reportes automáticos a partir de las pruebas.
+3. **Planificación y adaptación a cambios**: Por último, hemos adquirido la capacidad de seguir la planificación, así como replanificar y adaptarnos a los cambios que han ido surgiendo o los posibles retrasos que se han dado en el proyecto.
+
+Todo esto ha hecho que nos demos cuenta que en los proyectos en general uno de los aspectos más relevantes es la comunicación entre las distintas partes que componen el proyecto para conseguir los resultados esperados en la fecha esperada.
 # Experiencia personal
 ## Guillermo
 ### Nota personal
