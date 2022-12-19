@@ -41,8 +41,8 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 # Pruebas
 
 Realizadas por Benedicto Tapetado y Guillermo Santos Molero a 10 de diciembre.
-
-Se plantean 4 clases de pruebas:
+Se ha añadido un informe de pruebas.
+Se plantean 5 clases de pruebas:
 
 `AppTest: Para el caso de prueba 1`
 
