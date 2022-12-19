@@ -43,7 +43,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 ### Capa de Persistencia
 * DAO_Camino
 
-## Pruebas
+# Pruebas
 
 Realizadas por Víctor Ortega Gómez y Carlos Romero Navarro a 10 de diciembre.
 
