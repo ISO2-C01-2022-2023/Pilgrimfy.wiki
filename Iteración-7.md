@@ -30,4 +30,5 @@ en el caso de los peregrinos y por nota en el caso de los comentarios de los per
 ![Análisis_it7](https://user-images.githubusercontent.com/115094288/208312976-c409d4ee-5e90-4637-8f9d-09e5ad5dd36d.PNG)
 
 # Diséño
+![Captura de pantalla 2022-12-19 095929](https://user-images.githubusercontent.com/114908143/208399218-5f1693b8-b092-4531-a08b-cfe09e5e70f0.png)
 
