@@ -34,19 +34,20 @@ Realizado por Alonso Villamayor y Jorge López a día 19 de diciembre
 ![Captura de pantalla 2022-12-19 095929](https://user-images.githubusercontent.com/114908143/208399218-5f1693b8-b092-4531-a08b-cfe09e5e70f0.png)
 
 # Implementación
+Realizado por Alonso Villamayor y Jorge López a 19 de Diciembre.
 
-Realizado por Alonso Villamayor y Jorge López a día 19 de diciembre.
+Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las siguientes clases:
+## Cliente
+### Capa de Presentación
+* IU_EstadisticasGenerales
+## Servidor
+### Capa de Dominio
+* Negocio
+* Estadísticas
+* control_EstadisticasGenerales
 
-Se han añadido los siguientes componentes al sistema:
-
-Parte del cliente:
-> Presentación: IU_EstadisticasGenerales.
-
-> Dominio: control_EstadisticasGenerales, Negocio y Estadísticas.
-
-Parte del servidor:
-> Persistencia: DAO_Estadisticas.
-
+### Capa de Persistencia
+* DAO_Estadisticas
 
 # Pruebas
 
