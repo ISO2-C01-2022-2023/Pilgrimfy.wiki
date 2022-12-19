@@ -38,6 +38,7 @@ Realizado por Alonso Villamayor y Jorge López a día 19 de diciembre
 Realizado por Alonso Villamayor y Jorge López a día 19 de diciembre.
 
 Se han añadido los siguientes componentes al sistema:
+
 Parte del cliente:
 > Presentación: IU_EstadisticasGenerales.
 
