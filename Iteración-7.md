@@ -48,8 +48,24 @@ Parte del servidor:
 > Persistencia: DAO_Estadisticas.
 
 
+# Pruebas
 
+Realizadas a 19 de diciembre por Víctor Ortega Gómez y Carlos Romero Navarro
 
+Para las pruebas del sistema de estadísticas del administrador, se plantean 6 clases de pruebas, una por cada clase actora en el CDU.
+Las clases serían las siguientes:
+
+`IU_EstadísticasGeneralesTest : Para el comprobar el funcionamiento de la interfaz`
+
+`control_EstadisticasGeneralesTest: Para comprobar el gestor del dominio `
+
+`DAO_EstadísticasTest: Para comprobar el acceso a base de datos`
+
+`ClienteTest : Para comprobar los cambios del cliente`
+
+`EstadísticaTest: Para comprobar el funcionamiento de esta nueva clase `
+
+`NegocioTest: Para comprobar el funcionamiento de la clase` 
 
 
 
