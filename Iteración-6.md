@@ -54,7 +54,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 
 Realizadas por Jorge López y Alonso Villamayor a 18 de diciembre.
 
-Se plantean 4 clases de pruebas:
+Se plantean 6 clases de pruebas:
 
 `AppTest: Para el caso de prueba 1`
 
