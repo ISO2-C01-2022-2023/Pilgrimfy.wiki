@@ -42,8 +42,7 @@ Se han creado e integrado en el proyecto, a partir del diagrama de diseño, las 
 
 Realizadas por Benedicto Tapetado y Guillermo Santos Molero a 10 de diciembre.
 
-Para las pruebas del sistema de información sobre los caminos, se plantean 4 clases de pruebas, una por cada clase actora en el CDU.
-Las clases serían las siguientes:
+Se plantean 4 clases de pruebas:
 
 `AppTest: Para el caso de prueba 1`
 
