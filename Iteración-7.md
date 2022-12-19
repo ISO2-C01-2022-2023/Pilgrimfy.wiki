@@ -28,3 +28,6 @@ en el caso de los peregrinos y por nota en el caso de los comentarios de los per
 * Controlador: Controlador_EstadisticasGenerales mostrará la información solicitada.
 
 ![Análisis_it7](https://user-images.githubusercontent.com/115094288/208312976-c409d4ee-5e90-4637-8f9d-09e5ad5dd36d.PNG)
+
+# Diséño
+
