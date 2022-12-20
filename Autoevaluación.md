@@ -68,7 +68,13 @@ He aprendido a:
 - A realizar testing y visualizar cobertura y posibles errores
 ## Víctor
 ### Nota personal
+Al igual que la nota del trabajo, creo merecer una nota de un 8.5 debido a que he participado en toda reunión y decisión que hemos tenido que realizar. También he realizado todas las tareas que se me han asignado y me he preocupado de que, como resultado del laboratorio, salga un buen proyecto y siempre que he podido y he sabido he ayudado a mis compañeros.
 ### ¿Cómo he crecido como ingeniero software?
+Como ingeniero software he adquirido unas capacidades de trabajo en equipo y trabajo en un proyecto que antes no tenía, he aprendido a trabajar con un flujo de trabajo correcto y ahora soy capaz de proporcionar a un proyecto de una buena trazabilidad. 
+
+Una de las cosas más importantes que he aprendido, a parte de todo lo que conlleva la práctica como es el uso de maven, JUnit, Jacoco etc, es que una de las cosas más importantes de los proyectos es una buena comunicación con tu equipo de forma que así los proyectos puedan llegar a buen puerto y no fracasen por el camino.
+
+Por último comentar que gracias a este trabajo creo salir mucho más preparado al mundo laboral de lo que lo estaba antes. Ahora me veo capaz de adaptarme con más facilidad a un desarrollo real porque hemos estado trabajando tal y como se haría en un proyecto real. 
 ## Carlos
 ### Nota personal
 ### ¿Cómo he crecido como ingeniero software?
