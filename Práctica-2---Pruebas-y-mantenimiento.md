@@ -1,8 +1,8 @@
 # Ejercicio 1
 
-- Realizado por 
+- Realizado por Jorge López y Alonso Villamayor
 
-- Enlace al repositorio con la solución:
+- Enlace al repositorio con la solución: https://github.com/AlonsoVM/ISO2-22-23-C01Testing-P1
 
 # Ejercicio 2
 
