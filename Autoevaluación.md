@@ -53,7 +53,7 @@ La complejidad de las prácticas nos ha parecido asequible, no obstante, el tiem
 ### ¿Cómo he crecido como ingeniero software?
 ## Jorge
 ### Nota personal
-Durante esta práctica he podido mejorar mi faceta de analista y de implementador. Además he aprendido más acerca de como enfrentarme a problemas, que pueden surgir durante el trabajo en equipo.
+Durante esta práctica he podido mejorar mi faceta de analista y de implementador. Además he aprendido más acerca de como enfrentarme a problemas, que pueden surgir durante el trabajo en equipo. Al igual que la nota global del proyecto, creo merecer una nota entorno al 8,5.
 ### ¿Cómo he crecido como ingeniero software?
 He aprendido a: 
 - A desenvolverme en git
