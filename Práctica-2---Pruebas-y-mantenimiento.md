@@ -6,9 +6,9 @@
 
 # Ejercicio 2
 
-- Realizado por 
+- Realizado por Benedicto Tapetado y Guillermo Santos
 
-- Enlace al repositorio con la solución:
+- Enlace al repositorio con la solución: https://github.com/ISO2-C01-2022-2023/ISO2-2022-C01-Testing-P2.git
 
 # Ejercicio 3
 
