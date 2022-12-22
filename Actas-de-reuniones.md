@@ -546,7 +546,7 @@ No ha habido ningún ruego o pregunta que tratar.
 
 **1. Estado del desarrollo del proyecto**
 
-A día 14/12/2022, el proyecto sigue acarreando un retraso de 2 días, lo que supone no llegar a tiempo a la entrega del proyecto, el lunes 17 de diciembre. Por ello, se decide aumentar las horas extra (sin cobrar), para llegar a la release del lunes. Esta es una medida preventiva, ya que realmente quedan 2 días para llegar a la fecha límite, pero el equipo prefiere prevenir antes de confiarse. 
+A día 14/12/2022, el proyecto sigue acarreando un retraso de 2 días, lo que supone no llegar a tiempo a la entrega del proyecto, el lunes 19 de diciembre. Por ello, se decide aumentar las horas extra (sin cobrar), para llegar a la release del lunes. Esta es una medida preventiva, ya que realmente quedan 2 días para llegar a la fecha límite, pero el equipo prefiere prevenir antes de confiarse. 
 Así, este fin de semana, es posible que se sucedan horas de trabajo para llegar a la entrega del lunes.
 
 **2. Revisión del efecto de las horas extra al proyecto**
@@ -580,6 +580,8 @@ No ha habido ningún ruego o pregunta que tratar.
 * Carlos Romero Navarro
 
 ***
+
+# REUNIÓN 11ª (19-12-2022)
 
 **PUNTOS DEL DÍA**
 
