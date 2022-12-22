@@ -56,12 +56,14 @@ De cara a mi futuro profesional sin duda alguna considero que mis habilidades tr
 ### Nota personal
 
 Esta práctica ha resultado un verdadero reto para mí y mis compañeros. A pesar de parecer no tener una complejidad excesiva en un principio, presenta una dificultad importante: trabajar y quedar de forma continua cada semana. Sin embargo creo que lo hemos sabido solventar de buena manera.
+
 Aunque en un principio me resultó costoso empezar a manejar las diferentes herramientas con las que se debían de realizar la práctica, gracias al material complementario del campus, mi trabajo autónomo desarrollando búsquedas online y la ayuda de mis compañeros he sabido desenvolverme con ellas. He podido realizar las diferentes tareas que se me asignaban en tiempo y forma, pero todavía me queda profundizar en algunas herramientas como Maven. Teniendo todo esto en cuenta creo que mi nota personal estaría entorno al 8 o 9, siendo el trabajo en general sobresaliente bajo mi punto de vista.
 
 ### ¿Cómo he crecido como ingeniero software?
 
-Generalmente cuando una persona externa habla del perfil que tiene un ingeniero software tiende a calificarlos como personas frías, que aun dominando su trabajo no llegan a empatizar con la persona que tienen enfrente. Valoro de forma muy positiva todo lo aprendido en esta asignatura y concretamente en esta práctica sobre el “trabajo de cara al público”. 
-Por otra parte, ye aprendido a utilizar herramientas como Github y a dominar su interfaz sabiendo gestionar un repositorio mediante el principio de branching o ramificación. He conseguido formarme en el uso de Maven para realizar proyectos, de Junit para el testing y de los diferentes plugins relacionados con el mantenimiento como Surefire o Jacoco. Además, he podido emplear el IDE Eclipse para nuevas funcionalidades más allá de simplemente crear clases, explotando así el potencial del entorno.
+Generalmente cuando una persona externa habla del perfil que tiene un ingeniero software tiende a calificarlos como personas frías, que aun dominando su trabajo no llegan a empatizar con la persona que tienen enfrente. Valoro de forma muy positiva todo lo aprendido en esta asignatura y concretamente en esta práctica sobre el “trabajo de cara al público”.
+
+Por otra parte, he aprendido a utilizar herramientas como Github y a dominar su interfaz sabiendo gestionar un repositorio mediante el principio de branching o ramificación. He conseguido formarme en el uso de Maven para realizar proyectos, de Junit para el testing y de los diferentes plugins relacionados con el mantenimiento como Surefire o Jacoco. Además, he podido emplear el IDE Eclipse para nuevas funcionalidades más allá de simplemente crear clases, explotando así el potencial del entorno.
 En resumen, y como decía antes, me quedo con la parte humana que me ha enseñado este proyecto. Nos ha preparado para el futuro, donde no siempre trabajaremos en con nuestros amigos o conocidos y donde nos encontraremos dificultades por parte del cliente.
 
 ## Alonso
