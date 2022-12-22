@@ -44,7 +44,14 @@ La complejidad de las prácticas nos ha parecido asequible, no obstante, el tiem
 # Experiencia personal
 ## Guillermo
 ### Nota personal
+
+Al principio a todos nos costo un poco arrancar, ya que no estábamos seguros de cómo llevar algunas cosas a cabo, nos equivocamos, corregimos y seguimos trabajando. Creo que hemos llevado una actividad continua con el proyecto, contando con que tenemos otras asignaturas con las que cumplir. Al ser el encargado del grupo he intentado llevar un seguimiento del progreso en el proyecto y en que este progreso no se concentrara en la última semana. Considero que he cumplido con mi labor, aunque al principio me costó coger un poco la dinámica, considero que he acabado desenvolviéndome bastante bien con la gestión del proyecto y con todas las fases con las que cuenta un ciclo del proceso unificado de desarrollo. Es por todo esto que considero que mi nota estaría estar entre un 8 y un 9.
+
 ### ¿Cómo he crecido como ingeniero software?
+
+He adquirido conocimientos básicos en herramientas como maven o Junit y habilidades asociadas a la planificación de un proyecto, en la que entrarían por ejemplo la de estimar coste y esfuerzo de una tarea o la de marcar plazos de entrega. Sin duda la habilidad que mejor creo haber desarrollado, es la de trabajar en un grupo de desarrollo. Con ésto cuento tanto con el manejo de github, que al ser el encargado también contaba con la responsabilidad de autorizar o hacer los pull requests, como también cuento con lo más importante que me llevo de éstas prácticas, trabajar con otras personas en el mismo proyecto, lo que conlleva estudiar distintas opciones para afrontar un problema, mejorar en mi comunicación, liderazgo, iniciativa y empatía.
+De cara a mi futuro profesional sin duda alguna considero que mis habilidades tras la realización de este proyecto han mejorado considerablemente.
+
 ## Benedicto
 ### Nota personal
 ### ¿Cómo he crecido como ingeniero software?
