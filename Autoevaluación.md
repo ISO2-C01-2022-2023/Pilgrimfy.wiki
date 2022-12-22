@@ -57,7 +57,7 @@ De cara a mi futuro profesional sin duda alguna considero que mis habilidades tr
 
 Esta práctica ha resultado un verdadero reto para mí y mis compañeros. A pesar de parecer no tener una complejidad excesiva en un principio, presenta una dificultad importante: trabajar y quedar de forma continua cada semana. Sin embargo creo que lo hemos sabido solventar de buena manera.
 
-Aunque en un principio me resultó costoso empezar a manejar las diferentes herramientas con las que se debían de realizar la práctica, gracias al material complementario del campus, mi trabajo autónomo desarrollando búsquedas online y la ayuda de mis compañeros he sabido desenvolverme con ellas. He podido realizar las diferentes tareas que se me asignaban en tiempo y forma, pero todavía me queda profundizar en algunas herramientas como Maven. Teniendo todo esto en cuenta creo que mi nota personal estaría entorno al 8 o 9, siendo el trabajo en general sobresaliente bajo mi punto de vista.
+Aunque en un principio me resultó costoso empezar a manejar las diferentes herramientas con las que se debían de realizar la práctica, gracias al material complementario del campus, mi trabajo autónomo desarrollando búsquedas online y la ayuda de mis compañeros he sabido desenvolverme con ellas. He podido hacer las diferentes tareas que se me asignaban en tiempo y forma, pero todavía me queda profundizar en algunas herramientas como Maven. Teniendo todo esto en cuenta creo que mi nota personal estaría entorno al 8 o 9, siendo el trabajo en general sobresaliente bajo mi punto de vista.
 
 ### ¿Cómo he crecido como ingeniero software?
 
