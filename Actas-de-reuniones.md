@@ -437,3 +437,159 @@ No ha habido ningún ruego o pregunta que tratar.
 * Carlos Romero Navarro
 
 ***
+
+# REUNIÓN 8ª (24-11-2022)
+
+**PUNTOS DEL DÍA**
+
+	1. Revisión de la iteración en curso 
+	2. Revisión de tareas y funcionamiento de las pruebas
+	3. Puntos para la próxima reunión
+	4. Próxima reunión
+	5. Ruegos y preguntas
+
+**1. Revisión de la iteración en curso**
+
+A fecha de la celebración de esta reunión, el equipo se encuentra en la iteración 2, después de pasar 2 semanas en la 1, cosa que entraba dentro de la planificación. Así, a día de hoy, todo funciona de forma correcta y podemos decir que seguimos la planificación.
+
+**2. Revisión de tareas y funcionamiento de las pruebas**
+
+Las tarea actual sería el diseño e implementación de el CDU 2, por el equipo 3, que está en curso y según el equipo, progresa de acuerdo a la planificación.
+
+**3. Puntos para la próxima reunión**
+
+- Estado del desarrollo del proyecto.
+
+**4. Próxima reunión**
+
+_Por la forma en la que va progresando el proyecto, se decide que la próxima reunión ordinaria será en 2 semanas, si no ocurre ningún imprevisto_
+
+- Miércoles 7/12/2022
+- Viernes 9/12/2022
+
+**5. Ruegos y preguntas**
+
+No ha habido ningún ruego o pregunta que tratar.
+
+**ASISTENTES**
+
+* Guillermo Santos Molero
+
+* Benedicto Tapetado Díaz
+
+* Jorge López Villamayor 
+
+* Alonso Villamayor Moreno
+
+* Víctor Ortega Gómez 
+
+* Carlos Romero Navarro
+
+***
+
+# REUNIÓN 9ª (7-12-2022)
+
+**PUNTOS DEL DÍA**
+
+	1. Estado del desarrollo del proyecto
+	2. Decisión de aumento de horas de trabajo
+	3. Puntos para la próxima reunión
+	4. Próxima reunión
+	5. Ruegos y preguntas
+
+**1. Estado del desarrollo del proyecto**
+
+El estado a día 7-12-2022, el proyecto debería de estar en la iteración 5, concretamente en la fase de Diseño (al final del día). Sin embargo, como se puede ver reflejado en la Issues, aún vamos por la iteración 4, en la fase de Implementación. Por esto, de decide trabajar horas extra sin cobro alguno, para fidelizar al cliente y así llegar a tiempo a la entrega final de la release de versión 1.0.0.
+
+**2. Decisión de aumento de horas de trabajo**
+
+Como se refleja en el punto anterior, las horas de trabajo se aumentarán de forma ligera para poder llegar a tiempo. Esto supone en los 3 días restantes de esta semana, un aumento de 2h de trabajo para la realización de las tareas retrasadas.
+
+**3. Puntos para la próxima reunión**
+
+- Estado del proyecto
+- Revisión del efecto de las horas extra al proyecto
+
+**4. Próxima reunión**
+
+- Miércoles 14/12/2022
+
+**5. Ruegos y preguntas**
+
+No ha habido ningún ruego o pregunta que tratar.
+
+**ASISTENTES**
+
+* Guillermo Santos Molero
+
+* Benedicto Tapetado Díaz
+
+* Jorge López Villamayor 
+
+* Alonso Villamayor Moreno
+
+* Víctor Ortega Gómez 
+
+* Carlos Romero Navarro
+
+***
+
+# REUNIÓN 10ª (14-12-2022)
+
+**PUNTOS DEL DÍA**
+
+	1. Estado del desarrollo del proyecto
+	2. Revisión del efecto de las horas extra al proyecto
+	3. Puntos para la próxima reunión
+	4. Próxima reunión
+	5. Ruegos y preguntas
+
+**1. Estado del desarrollo del proyecto**
+
+A día 14/12/2022, el proyecto sigue acarreando un retraso de 2 días, lo que supone no llegar a tiempo a la entrega del proyecto, el lunes 17 de diciembre. Por ello, se decide aumentar las horas extra (sin cobrar), para llegar a la release del lunes. Esta es una medida preventiva, ya que realmente quedan 2 días para llegar a la fecha límite, pero el equipo prefiere prevenir antes de confiarse. 
+Así, este fin de semana, es posible que se sucedan horas de trabajo para llegar a la entrega del lunes.
+
+**2. Revisión del efecto de las horas extra al proyecto**
+
+La pequeña asignación de horas extra no ha sido fructífera, ya que tras una semana, el retraso seguía vigente. Por esto, como se ha decidido en el punto anterior, se toman medidas más fuertes, para poder entregarlo a tiempo. Desde el equipo sabemos que no es una buena solución al problema, ya que ha sido un fallo de organización por nuestra parte, pero es un proyecto importante y consideramos que unas horas extra durante 5 días no pueden afectar demasiado a nuestro rendimiento final.
+
+**3. Puntos para la próxima reunión**
+
+- Último pull request y creación de la release 1.0.0
+
+**4. Próxima reunión**
+
+- Lunes 7/12/2022
+
+**5. Ruegos y preguntas**
+
+No ha habido ningún ruego o pregunta que tratar.
+
+**ASISTENTES**
+
+* Guillermo Santos Molero
+
+* Benedicto Tapetado Díaz
+
+* Jorge López Villamayor 
+
+* Alonso Villamayor Moreno
+
+* Víctor Ortega Gómez 
+
+* Carlos Romero Navarro
+
+***
+
+**PUNTOS DEL DÍA**
+
+	1. Último merge y creación de la release 1.0.0
+	2. Ruegos y preguntas
+
+**1. Último merge y creación de la release 1.0.0**
+
+El equipo, después de conseguir in extremis la realización a tiempo del proyecto, nos reunimos para realizar y revisar el merge de la release 1.0.0 de nuestro proyecto, versión que se entregará al cliente y quedará pendiente de mantener durante iteraciones posteriores. Está alojada en la rama releases, donde podremos ver el resultado final
+
+**2. Ruegos y preguntas**
+
+No ha habido ruegos ni preguntas
