@@ -57,7 +57,19 @@ De cara a mi futuro profesional sin duda alguna considero que mis habilidades tr
 ### ¿Cómo he crecido como ingeniero software?
 ## Alonso
 ### Nota personal
+
+La notar personal sería de un 8.5, pues a lo largo del proyecto, tanto yo como mis compañeros nos hemos encontrado con problemas que fácilmente pueden darse en el mundo real, ya sea a la hora de trabajar en equipo, o otros tipos de problema. Respecto al tema individual, me he involucrado lo máximo posible con el objetivo de obtener una buena práctica.
 ### ¿Cómo he crecido como ingeniero software?
+
+Uno de los aspectos principales y que más importante me parece, es que he aprendido al uso de github, no solo el funcionamiento desde el punto de vista de como gestionar un repositorio o su wiki, si no el uso que se le da a este tipo de tecnologías en la industria, usando issues, branching, pull&request, merges.
+
+También, he aprendido la importancia de como trabajar en equipo, por ejemplo, si me retrasaba en una fase del desarrollo, este retraso no solo me perjudicaba a mi, si no que perjudica a todos mis compañeros y al proyecto.
+
+Además he aprendido a desenvolverme bajo "presión" pues como acabo de mencionar, un pequeño retraso por no saber realizar algo correctamente puede afectar significativamente al proyecto. Esta presión también puede venir aumentada por el hecho de que uno de los objetivos es seguir una planificación, lo que hace que los retrasos sean mucho más notorios.
+
+Respecto a conocimientos técnicos, he aprendido a como crear proyectos reales para poder crear versiones ejecutables completas de un sistema gracias al uso de herramientas como maven. También he aprendido al uso de Junit para la codificación de las pruebas, así como a analizar los informes generados por herramientas como Jacoco. Por ultimo, he conocido herramientas y técnicas para realizar el mantenimiento de una aplicación, cosa que hasta ahora para mi era totalmente desconocido.
+
+
 ## Jorge
 ### Nota personal
 
