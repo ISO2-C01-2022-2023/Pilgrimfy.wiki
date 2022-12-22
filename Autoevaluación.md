@@ -53,6 +53,7 @@ La complejidad de las prácticas nos ha parecido asequible, no obstante, el tiem
 ### ¿Cómo he crecido como ingeniero software?
 ## Jorge
 ### Nota personal
+
 Durante esta práctica he podido mejorar mi faceta de analista y de implementador. Además he aprendido más acerca de como enfrentarme a problemas, que pueden surgir durante el trabajo en equipo. Al igual que la nota global del proyecto, creo merecer una nota entorno al 8,5.
 ### ¿Cómo he crecido como ingeniero software?
 He aprendido a: 
@@ -66,15 +67,31 @@ He aprendido a:
 - A cómo automatizar generación de documentación de testing y mantenimiento
 - A utilizar JUnit
 - A realizar testing y visualizar cobertura y posibles errores
+
 ## Víctor
 ### Nota personal
+
 Al igual que la nota del trabajo, creo merecer una nota de un 8.5 debido a que he participado en toda reunión y decisión que hemos tenido que realizar. También he realizado todas las tareas que se me han asignado y me he preocupado de que, como resultado del laboratorio, salga un buen proyecto y siempre que he podido y he sabido he ayudado a mis compañeros.
+
 ### ¿Cómo he crecido como ingeniero software?
+
 Como ingeniero software he adquirido unas capacidades de trabajo en equipo y trabajo en un proyecto que antes no tenía, he aprendido a trabajar con un flujo de trabajo correcto y ahora soy capaz de proporcionar a un proyecto de una buena trazabilidad. 
 
 Una de las cosas más importantes que he aprendido, a parte de todo lo que conlleva la práctica como es el uso de maven, JUnit, Jacoco etc, es que una de las cosas más importantes de los proyectos es una buena comunicación con tu equipo de forma que así los proyectos puedan llegar a buen puerto y no fracasen por el camino.
 
 Por último comentar que gracias a este trabajo creo salir mucho más preparado al mundo laboral de lo que lo estaba antes. Ahora me veo capaz de adaptarme con más facilidad a un desarrollo real porque hemos estado trabajando tal y como se haría en un proyecto real. 
+
 ## Carlos
 ### Nota personal
+
+La nota personal que me asigno sería un 8'7. Me pongo esta nota, algo superior a la nota del proyecto, por el hecho de la carga de trabajo que he tenido por el hecho de ser el secretario del grupo y a su vez el desempeño que he tenido como este. 
+En primer lugar, la carga ha venido por ese extra de trabajo que he tenido que realizar sobre mis compañeros, que no ha sido excesiva, pero sí a resaltar bajo mi punto de vista. Por otro lado, el desempeño que he tenido como secretario creo que ha podido ser mejor, ya que en mi principal tarea, la escritura de actas, me he retrasado de forma significativa, ya que muchas de estas han quedado en forma de borrador más tiempo del debido, cosa que no ha sido buena para el proyecto y admito.
+En conclusión, me impongo esa nota en conjunto por mis acciones en el proyecto, resaltando lo mejor y lo peor que he tenido como participante.
+
 ### ¿Cómo he crecido como ingeniero software?
+
+Como ingeniero software he crecido de forma significativa, ya que he aprendido a trabajar en un proyecto grande con un equipo de más de 2 personas, que hasta ahora había sido el máximo con el que había trabajado en una práctica de este calibre. Creo que ha sido una experiencia estresante a la vez que interesante, pues he sentido la presión a la hora de la entrega de un componente, pero he aprendido a trabajar a tiempo para solventar los problemas.
+
+Por otro lado, he aprendido muchas herramientas útiles para el desarrollo de mis competencias, como puede ser el uso de Maven para la generación de informes; los plugins como JUnit, PMD o Findbugs, para las pruebas y mantenimiento del proyecto, que me han parecido muy útiles, aunque sea simplemente por conocerlas. Además, he mejorado mi destreza de gestión de GitHub, con el que estaba familiarizado a un nivel muy bajo (gestión de una única rama sobre la que se hacían todos los push, como un repositorio de trabajo conjunto), pero que he ahora sé manejar con mayor soltura, factor que mejorará mi gestión de proyectos futuros dentro de mi carrera, tanto educativa como laboral.
+
+En conclusión, pese a que ha sido un proyecto algo agobiante, he aprendido mucho sobre tecnologías relacionadas con el mundo de la Ingeniería del Software y la gestión de un proyecto, factores que me han ayudado a reforzar y sentir correcta mi decisión de intensificación.
