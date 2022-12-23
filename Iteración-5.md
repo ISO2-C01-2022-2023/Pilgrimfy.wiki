@@ -44,12 +44,12 @@ Realizadas por Benedicto Tapetado y Guillermo Santos Molero a 10 de diciembre.
 Se ha añadido un informe de pruebas.
 Se plantean 5 clases de pruebas:
 
-`AppTest: Para el caso de prueba 1`
+`AppTest: Para las pruebas de la clase 1` 
 
-`AppTest2: Para el caso de prueba 2`
+`AppTest2: Para las pruebas de la clase 2`
 
-`AppTest3: Para el caso de prueba 3`
+`AppTest3: Para las pruebas de la clase 3`
 
-`AppTest4: Para el caso de prueba 4`
+`AppTest4: las pruebas de la clase 4`
 
-`AppTest5: Para el caso de prueba 5`
+`AppTest5: las pruebas de la clase 5`
