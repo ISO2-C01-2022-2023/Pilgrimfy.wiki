@@ -50,6 +50,6 @@ Se plantean 5 clases de pruebas:
 
 `AppTest3: Para las pruebas de la clase 3`
 
-`AppTest4: las pruebas de la clase 4`
+`AppTest4: Para las pruebas de la clase 4`
 
-`AppTest5: las pruebas de la clase 5`
+`AppTest5: Para las pruebas de la clase 5`
