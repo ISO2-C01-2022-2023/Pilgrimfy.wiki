@@ -56,14 +56,14 @@ Realizadas por Jorge López y Alonso Villamayor a 18 de diciembre.
 
 Se plantean 6 clases de pruebas:
 
-`AppTest: Para el caso de prueba 1`
+`AppTest: Para las pruebas de la clase 1` 
 
-`AppTest2: Para el caso de prueba 2`
+`AppTest2: Para las pruebas de la clase 2`
 
-`AppTest3: Para el caso de prueba 3`
+`AppTest3: Para las pruebas de la clase 3`
 
-`AppTest4: Para el caso de prueba 4`
+`AppTest4: Para las pruebas de la clase 4`
 
-`AppTest5: Para el caso de prueba 5`
+`AppTest5: Para las pruebas de la clase 5`
 
-`AppTest6: Para el caso de prueba 6`
+`AppTest6: Para las pruebas de la clase 5`
